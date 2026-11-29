@@ -60,7 +60,7 @@ button,input{font:inherit}
 
 .character-info h3 {
   margin: 0;
-
+}
 .creator-grid {
   grid-template-columns: repeat(2, 1fr);
   gap: 40px;
