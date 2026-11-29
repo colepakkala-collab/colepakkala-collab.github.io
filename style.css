@@ -49,3 +49,8 @@ button,input{font:inherit}
 .support-copy small {
   margin-top: 12px;
 }
+
+.navigation a[href="#support"] {
+  color: #e15a60;
+  font-weight: bold;
+}
