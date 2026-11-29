@@ -14,11 +14,3 @@ navigation.querySelectorAll("a").forEach(link => {
 });
 
 document.getElementById("year").textContent = new Date().getFullYear();
-
-// This is intentionally a demo. Connect the signup form to a mailing-list
-// provider before collecting real registrations.
-document.getElementById("signupForm").addEventListener("submit", event => {
-  event.preventDefault();
-  document.getElementById("formNote").textContent =
-    "This demo form is not connected yet. Please connect a signup service before launch.";
-});
