@@ -605,3 +605,21 @@ object-position: center 0%;
     height: auto;
   }
 }
+
+/* Homepage tagline */
+
+.hero-subtitle {
+  font-size: 28px;
+  max-width: 400px;
+  width: 100%;
+  text-align: center;
+  margin: 18px 0 0;
+  line-height: 1.5;
+}
+
+@media (max-width: 850px) {
+  .hero-subtitle {
+    font-size: 22px;
+    margin: 18px auto 0;
+  }
+}
