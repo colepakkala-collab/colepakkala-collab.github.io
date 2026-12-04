@@ -564,7 +564,7 @@ body {
   max-width: 480px;
   height: 430px;
   object-fit: cover;
-  object-position: center 30%;
+object-position: center 0%;
   border: none;
   border-radius: 0;
   box-shadow: none;
@@ -582,5 +582,26 @@ body {
   .read-cover img {
     max-width: 360px;
     height: 340px;
+  }
+}
+
+/* Full homepage cover without cropping */
+
+.hero-cover img {
+  display: block;
+  width: 100%;
+  max-width: 500px;
+  height: auto;
+  max-height: none;
+  object-fit: contain;
+  border: none;
+  border-radius: 0;
+  box-shadow: none;
+}
+
+@media (max-width: 850px) {
+  .hero-cover img {
+    max-width: 360px;
+    height: auto;
   }
 }
