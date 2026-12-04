@@ -449,3 +449,87 @@ body {
   height: 100%;
   object-fit: contain;
 }
+
+/* Official manga cover layout */
+
+.hero,
+.read-section {
+  display: grid;
+  grid-template-columns: minmax(0, 1.4fr) minmax(0, 1fr);
+  align-items: center;
+  gap: 50px;
+}
+
+.hero {
+  height: auto;
+  min-height: 100vh;
+  padding: 125px 8% 85px;
+}
+
+.hero h1 {
+  font-size: clamp(40px, 5.5vw, 90px);
+}
+
+.hero-cover,
+.read-cover {
+  position: relative;
+  z-index: 2;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-width: 0;
+}
+
+.hero-cover img {
+  display: block;
+  width: 100%;
+  max-width: 400px;
+  max-height: 72vh;
+  object-fit: contain;
+}
+
+.read-cover img {
+  display: block;
+  width: 100%;
+  max-width: 340px;
+  height: auto;
+}
+
+.hero-cover img,
+.read-cover img {
+  border-radius: 3px;
+  box-shadow: 0 15px 40px rgba(36, 55, 70, 0.18);
+}
+
+/* Mobile and tablet layout */
+
+@media (max-width: 850px) {
+  .hero,
+  .read-section {
+    grid-template-columns: 1fr;
+    gap: 40px;
+  }
+
+  .hero-content,
+  .read-content {
+    text-align: center;
+    margin: 0 auto;
+  }
+
+  .hero-subtitle {
+    margin-left: auto;
+    margin-right: auto;
+  }
+
+  .hero-actions,
+  .platform-links {
+    justify-content: center;
+    align-items: center;
+  }
+
+  .hero-cover img,
+  .read-cover img {
+    max-width: 300px;
+    max-height: none;
+  }
+}
