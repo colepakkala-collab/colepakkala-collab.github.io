@@ -533,3 +533,54 @@ body {
     max-height: none;
   }
 }
+
+/* Adjusted manga cover sizes */
+
+.hero-cover,
+.read-cover {
+  padding: 0;
+  border: none;
+  background: transparent;
+}
+
+/* Homepage cover */
+
+.hero-cover img {
+  width: 100%;
+  max-width: 500px;
+  height: 650px;
+  max-height: 75vh;
+  object-fit: cover;
+  object-position: center top;
+  border: none;
+  border-radius: 0;
+  box-shadow: none;
+}
+
+/* Reading section cover */
+
+.read-cover img {
+  width: 100%;
+  max-width: 480px;
+  height: 430px;
+  object-fit: cover;
+  object-position: center 30%;
+  border: none;
+  border-radius: 0;
+  box-shadow: none;
+}
+
+/* Mobile layout */
+
+@media (max-width: 850px) {
+  .hero-cover img {
+    max-width: 360px;
+    height: 480px;
+    max-height: none;
+  }
+
+  .read-cover img {
+    max-width: 360px;
+    height: 340px;
+  }
+}
