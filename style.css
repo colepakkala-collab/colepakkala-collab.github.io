@@ -824,3 +824,39 @@ object-position: center 0%;
     font-size: 18px;
   }
 }
+
+/* Restore layout without artwork */
+
+.hero {
+  display: flex;
+  height: min(850px, 100vh);
+  min-height: 650px;
+}
+
+.read-section {
+  display: flex;
+  min-height: 560px;
+}
+
+/* Remove artwork backgrounds */
+
+.hero-image,
+.read-backdrop,
+.character-card .character-art,
+.gallery-grid .gallery-item,
+.support-art,
+.creators .creator-avatar,
+.news-image {
+  background-image: none !important;
+}
+
+.support-art {
+  background-color: #e4eff7;
+}
+
+@media (max-width: 650px) {
+  .hero {
+    height: auto;
+    min-height: 690px;
+  }
+}
